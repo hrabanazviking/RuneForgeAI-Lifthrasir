@@ -724,7 +724,7 @@ class LocalInferenceAdapter:
             detail = "enabled but no transport injected; unavailable"
             available = False
         else:
-            detail = "enabled with injected transport (fixture level)"
+            detail = "enabled with injected transport"
             available = True
         return ModelCapabilities(
             provider_name=self.name, model_id=self._model_id,
